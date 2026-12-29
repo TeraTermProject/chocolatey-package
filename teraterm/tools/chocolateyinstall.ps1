@@ -3,12 +3,12 @@
 $packageName= 'teraterm'
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$url      = 'https://github.com/TeraTermProject/teraterm/releases/download/v5.7.2/teraterm-5.7.2-x86.exe'
-$checksum = 'a0ba83c3f953b83c50185b1ccc563b1ffa817d05bccff983731901b7473d8c89'
+$url      = 'https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x86.exe'
+$checksum = 'a06d56fd422a9591e16ebece61110852d91ee47502cf47057652e43122371fee'
 
 # x64
-$url64      = 'https://github.com/TeraTermProject/teraterm/releases/download/v5.7.2/teraterm-5.7.2-x64.exe'
-$checksum64 = 'aad9d749e5f37221249d9c69905bc49845469082d7123c8557ce7bdc1b6e8ef1'
+$url64      = 'https://github.com/TeraTermProject/teraterm/releases/download/v5.7.3/teraterm-5.7.3-x64.exe'
+$checksum64 = '66b1c0db8dcc9fa937128499922dbc5e84d598ad67bdb66c9b3624a7df38895e'
 
 # ARM64
 #   https://docs.chocolatey.org/en-us/create/functions/get-osarchitecturewidth/#notes
